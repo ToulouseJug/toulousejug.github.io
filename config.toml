@@ -22,6 +22,10 @@ pygmentCodeFences = true
   rss = true
   comments = true
   lookingForSponsors = true
+  next = "ToulouseJUG - La Der de 2026"
+  nextDate = 2026-12-08
+  nextFlyer = "images/2026-12-08-toulousejug-la-der-de-2026/promo.jpg"
+  nextEvent = "https://www.meetup.com/toulouse-java-user-group/events/317549304"
 
 [Author]
   name = "Toulouse JUG"
