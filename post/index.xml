@@ -5,10 +5,21 @@
     <link>https://www.toulousejug.org/post/</link>
     <description>Recent content in Posts on Toulouse JUG</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Tue, 07 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://www.toulousejug.org/post/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>ToulouseJUG - La Der de 2026</title>
+      <link>https://www.toulousejug.org/post/2026-12-08-toulousejug-la-der-de-2026/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.toulousejug.org/post/2026-12-08-toulousejug-la-der-de-2026/</guid>
+      <description>Nouvelle soirée du Java User Group Toulousain le mardi 8 décembre à 19h, chez Epitech Toulouse.
+Comme chaque mois (enfin presque&amp;hellip;), le Toulouse JUG se réunit pour un nouveau meetup autour des technologies Java/JVM.
+Pour cette fois, pas de programme de présentations établi, juste le plaisir de se retrouver. Il se peut que l&amp;rsquo;un d&amp;rsquo;entre nous se motive suffisamment pour nous proposer une petite review des nouveautés du JDK 27, chose que nous aurions dû faire en septembre/octobre, mais je ne vous fait pas de promesse.</description>
+    </item>
     
     <item>
       <title>ToulouseJUG - Venez comme vous êtes</title>
