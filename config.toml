@@ -22,6 +22,10 @@ pygmentCodeFences = true
   rss = true
   comments = true
   lookingForSponsors = true
+  next = "Java4Shell"
+  nextDate = 2027-01-07
+  nextFlyer = "images/2027-01-07-java4shell/promo.jpg"
+  nextEvent = "https://www.meetup.com/toulouse-java-user-group/events/317848793"
 
 [Author]
   name = "Toulouse JUG"
