@@ -17,4 +17,4 @@ id = "devoxxfr2025"
 url = "https://www.devoxx.fr/"
 title = "Devoxx France 2025"
 logo = "/images/promotions/devoxxfr2025.png"
-current = true
+current = false

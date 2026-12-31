@@ -11,7 +11,7 @@ Event data comes from Meetup's public pages through a bundled helper; no login o
 ## How the site uses events
 
 - **Home "Prochain événement"**: driven only by `config.toml` `[Params]`: `next` (title), `nextDate`, `nextFlyer`, `nextEvent`. If `next` is absent, or `nextDate` is not in the future at build time, the home page says "en cours de préparation" (template safety net; still clean the config up).
-- **Home "Dernier événement"**: the newest *published* post in `content/post/`, displaying that post's `date`. So `date` must be the **event day**.
+- **Home "Dernier événement"**: the newest *published* post in `content/post/` **that has an `event:` front matter**, displaying that post's `date`. So `date` must be the **event day**, and `event:` must be set on every event post. A post without `event:` is an article and never appears there.
 - **Hugo hides future-dated posts** (no `buildFuture`). An announced event therefore gets a post dated on the event day with **no `draft`**: it appears by itself on the first build on/after that day. `hugo serve` also hides it unless run with `-F`.
 - A post is linked to its Meetup event by its `event:` front matter. That is how "has no post yet" is decided.
 

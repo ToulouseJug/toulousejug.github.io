@@ -31,7 +31,7 @@ The build prints a few `WARN` lines (deprecated `Page.Dir`, missing section/taxo
 
 ## Layout
 
-- `content/post/YYYY-MM-DD-slug.md`: one file per event. Front matter: `title`, `date`, `host`, `draft`, `sponsors`, `partners`, `authors`, `flyer`, `event` (Meetup URL).
+- `content/post/YYYY-MM-DD-slug.md`: one file per event. Front matter: `title`, `date`, `host`, `draft`, `sponsors`, `partners`, `authors`, `flyer`, `event` (Meetup URL). A post **without `event`** is an article, not an event: the home page's "Dernier événement" ignores it (it only considers posts that have `event`), so an article needs no `flyer`.
 - `content/page/`, `content/team/`: static pages.
 - `data/*.toml`: hosts, sponsors, partners, authors, members, menus, promotions.
 - `static/images/`: copied as-is to the site. Event flyers live in `static/images/<date>-<slug>/`.
